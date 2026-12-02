@@ -1,8 +1,9 @@
 import joblib
 import pandas as pd
 import streamlit as st 
+from pathlib import Path
 
-artifacts = joblib.load('model.pickle')
+artifacts = joblib.load(Path(__file__).parent / 'model.pickle')
 
 model = artifacts['model']
 encoder = artifacts['encoder']
