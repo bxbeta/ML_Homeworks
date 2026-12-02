@@ -1,11 +1,5 @@
-pandas
-numpy<2.4
-matplotlib
-seaborn
-ydata-profiling
-scikit-learn
-setuptools<81
-ipykernel
 streamlit
+pandas
+numpy
+scikit-learn
 joblib
-jupyter
