@@ -29,8 +29,8 @@ for col, categories in zip(cat_cols, encoder.categories_):
 if st.button('Предсказать стоимость'):
     df = pd.DataFrame([data])
     encoded = encoder.transform(df[cat_cols])
-    df = pd.concat([df.drop(columns=cat_cols, axis=1), encoded], axis=1)
-    
+    df = pd.concat([df.drop(columns=cat_cols), encoded], axis=1)
+   
     df = df[feature_names] 
     prediction = model.predict(df)[0]
     
